@@ -29,7 +29,7 @@ if ($quantidade == 1) {
         $_SESSION['iddono'] = $iddono;
         $_SESSION['foto'] = $foto;
 
-        header("Location: home.php");
+        header("Location: perfil_dono.php");
     } else {
         header("Location: index.php?erro=login&email=$email");
     }
