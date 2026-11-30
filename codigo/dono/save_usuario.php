@@ -1,5 +1,5 @@
 <?php
-    require_once("conexao.php");
+    require_once("../conexao.php");
     $nome = $_POST['nome'];
     $email = $_POST['email'];
     $senha =$_POST['senha'];
@@ -33,4 +33,4 @@
     mysqli_stmt_bind_param($comando, "ssssssss", $nome, $data_nascimento, $cpf, $endereco, $email, $nova_senha, $novo_nome, $telefone);
     mysqli_stmt_execute($comando);
 
-    header("Location: index.php");
+    header("Location: /index.php");

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="pet_chop.css">
+    <link rel="stylesheet" href="/pet_chop.css">
     <title>Bem Vindo</title>
 </head>
 <body>
@@ -19,7 +19,7 @@
             <br>
             <input type="submit" value="Entrar">
         </form>
-        <a class="link-menu" href="form_usuario.php">Cadastre-se</a>
+        <a class="link-menu" href="/dono/form_usuario.php">Cadastre-se</a>
     </div>
 </body>
 </html>

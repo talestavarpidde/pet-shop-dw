@@ -1,6 +1,6 @@
 <?php
-require_once("conexao.php");
-require_once("verifica_sessao.php");
+require_once("../conexao.php");
+require_once("../verifica_sessao.php");
 
 $nome = $_POST['nome'];
 $sexo = $_POST['sexo'];
@@ -31,4 +31,4 @@ $iddono = $_SESSION['iddono'];
     
     mysqli_stmt_bind_param($comando, "ssssii", $caminho_destino, $nome, $sexo, $data_nascimento, $tipo_paciente, $iddono);
     mysqli_stmt_execute($comando);
-    header("Location: home.php");
+    header("Location: /home.php");

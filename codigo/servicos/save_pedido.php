@@ -1,6 +1,6 @@
 <?php
-require_once("verifica_sessao.php");
-require_once("conexao.php");
+require_once("../verifica_sessao.php");
+require_once("../conexao.php");
 
     $idpaciente = $_POST['idpaciente'];
     $servicos = $_POST['servicos']; 
@@ -17,6 +17,6 @@ require_once("conexao.php");
 
         mysqli_stmt_close($comando);
         mysqli_close($conexao);
-        header("Location: home.php");
+        header("Location: /home.php");
 
 ?>

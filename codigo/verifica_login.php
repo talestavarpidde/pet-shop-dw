@@ -29,10 +29,10 @@ if ($quantidade == 1) {
         $_SESSION['iddono'] = $iddono;
         $_SESSION['foto'] = $foto;
 
-        header("Location: home.php");
+        header("Location: /home.php");
     } else {
-        header("Location: index.php?erro=login&email=$email");
+        header("Location: /index.php?erro=login&email=$email");
     }
 } else {
-    header("Location: index.php?erro=login&email=$email");
+    header("Location: /index.php?erro=login&email=$email");
 }

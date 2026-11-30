@@ -1,6 +1,6 @@
 <?php
-require_once("verifica_sessao.php");
-require_once("conexao.php");
+require_once("../verifica_sessao.php");
+require_once("../conexao.php");
 $iddono = $_SESSION['iddono'];
 ?>
 <!DOCTYPE html>
@@ -8,7 +8,7 @@ $iddono = $_SESSION['iddono'];
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="pet_chop.css">
+    <link rel="stylesheet" href="../pet_chop.css">
     <title>Solicitar Serviço de Estética</title>
 </head>
 <body>

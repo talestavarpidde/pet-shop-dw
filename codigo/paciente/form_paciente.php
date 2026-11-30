@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="pet_chop.css">
+    <link rel="stylesheet" href="../pet_chop.css">
     <title>Cadastro  de pets</title>
 </head>
 <body>
@@ -29,7 +29,7 @@
         <select name="raca" id="raca" required>
             <?php
             
-            require_once("conexao.php");
+            require_once("../conexao.php");
             
             $sql = "SELECT * FROM tipo_paciente;";
             
