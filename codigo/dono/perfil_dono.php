@@ -18,7 +18,7 @@ $dono = $_SESSION['iddono'];
 <br><br><br><br><br>
 <?php
 
-$sql = "SELECT p.*, t.especie, t.porte FROM paciente p JOIN tipo_paciente t ON p.tipo_paciente_idtipo_paciente = t.idtipo_paciente WHERE p.dono_iddono = ?;";
+$sql = "SELECT paciente.nome_paciente, paciente.foto_paciente,paciente.sexo, paciente.data_nascimento_paciente, tipo_paciente.especie, tipo_paciente.porte FROM paciente JOIN tipo_paciente ON paciente.tipo_paciente_idtipo_paciente = tipo_paciente.idtipo_paciente WHERE paciente.dono_iddono = ?;";
 $comando = mysqli_prepare($conexao, $sql);
 mysqli_stmt_bind_param($comando, "i", $dono);
 mysqli_stmt_execute($comando);
@@ -31,17 +31,18 @@ if ($posse == 0) {
     echo "<button><a href='/paciente/form_paciente.php'>Cadastre seu animal</a></button>";
 } 
 else {
-    echo "<h2>Seus Animais:</h2>";
-    echo "<table border='1' cellpadding='10' cellspacing='0'>";
-    echo "<tr>";
-    echo "<th>Foto</th>";
-    echo "<th>Nome</th>";
-    echo "<th>Espécie</th>";
-    echo "<th>Porte</th>";
-    echo "<th>Sexo</th>";
-    echo "<th>Nascimento</th>";
-    echo "</tr>";
-    
+    ?>
+    <h2>Seus Animais:</h2>
+    <table border='1' cellpadding='10' cellspacing='0'>
+    <tr>
+    <th>Foto</th>
+    <th>Nome</th>
+    <th>Espécie</th>
+    <th>Porte</th>
+    <th>Sexo</th>
+    <th>Nascimento</th>
+    </tr>
+    <?
     while ($animal = mysqli_fetch_assoc($resultado)) {
         echo "<tr>";
         echo "<td><img src='../fotos_pacientes/" . htmlspecialchars($animal['foto_paciente']) . "' alt='Foto do Animal' width='50'></td>";
