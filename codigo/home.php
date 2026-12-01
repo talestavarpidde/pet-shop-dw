@@ -11,5 +11,6 @@
     <a class="link-menu" href="/paciente/form_especies.php">Formulario de Espécies</a>
     <a class="link-menu" href="/servicos/form_servicos.php">Formulario de Serviços</a>
     <a class="link-menu" href="/servicos/form_pedidos.php">Formulario de Pedidos</a>
+    <a class="link-menu" href="/dono/perfil_dono.php">Perfil do Dono</a>
 </body>
 </html>
