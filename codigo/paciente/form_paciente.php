@@ -37,7 +37,7 @@ if (isset($_GET['id'])) {
 <body>
     <h2><?php echo ($idpaciente != "") ? "Editar Pet" : "Novo Pet"; ?></h2>
     
-    <form class="formulario" action="salvar_paciente.php <?php echo "?id=" . $idpaciente : ""; ?>" method="post" enctype="multipart/form-data">
+    <form class="formulario" action="salvar_paciente.php<?php echo ($idpaciente != '') ? "?id=" . $idpaciente : ""; ?>" method="post" enctype="multipart/form-data">
         
         <label for="nome">Nome:</label>
         <input type="text" name="nome" id="nome" value="<?php echo $nome; ?>" required>
