@@ -10,8 +10,8 @@ trabalho do 3°tri sobre um pet shop
 - [x] Deve possuir um formulário capaz de inserir registros.
 - [ ] Todo cadastro deve oferecer uma opção para edição dos registros.
 - [x] Ao menos um dos cadastros deve usar o campo INPUT CHECKBOX com opções.
-- [ ] Deve possuir ao menos uma página capaz de listar registros.
-- [ ] Deve possuir OPÇÕES de pesquisa de registros.
+- [x] Deve possuir ao menos uma página capaz de listar registros.
+- [x] Deve possuir OPÇÕES de pesquisa de registros.
 - [x] Deve usar SESSION para controlar o acesso ao sistema (via login/senha).
 - [x] Deve trabalhar com envio de arquivos (foto ou outro que fizer sentido).
 - [ ] Todo o projeto deve ser estilizado com CSS (Bootstrap).
