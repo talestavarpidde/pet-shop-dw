@@ -15,25 +15,24 @@ if (isset($_GET['valor'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../pet_chop.css">
-    <title>Perfil: <?php echo htmlspecialchars($_SESSION['nome_dono']);?></title>
+    <title>Perfil: <?php echo $_SESSION['nome_dono']; ?></title>
 </head>
 <body class="home">
     <div>
-        <img id="foto_perfil" src="<?php echo 'fotos_donos/' . htmlspecialchars($_SESSION['foto_dono'] ?? ''); ?>" alt="Foto do Dono"> 
-        <?php echo htmlspecialchars($_SESSION['nome_dono']); ?>
+        <img id="foto_perfil" src="fotos_donos/<?php echo htmlspecialchars($_SESSION['foto']); ?>" alt="Foto do Dono">
+        <?php echo $_SESSION['nome_dono']; ?>
     </div>
-<br><br><br><br><br>
+    <br><br><br><br><br>
 
-    <!-- Formulário de Pesquisa -->
     <form action="" method="get">
         Pesquisar pet por nome: <br>
-        <input type="text" name="valor" value="<?php echo htmlspecialchars($valor); ?>">
+        <input type="text" name="valor" value="<?php echo $valor; ?>">
         <br><br>
         <input type="submit" value="Pesquisar">
         <br><br>
         <a href="perfil_dono.php">Limpar / Ver Todos</a>
     </form>
-<br><br>
+    <br><br>
 
 <?php
 // Prepara a consulta considerando se o usuário digitou algo na busca ou não
@@ -76,7 +75,7 @@ if ($posse == 0) {
     
     while ($animal = mysqli_fetch_assoc($resultado)) {
         echo "<tr>";
-        echo "<td><img src='../fotos_pacientes/" . $animal['foto_paciente'] . "' alt='Foto do Animal' width='50'></td>";
+        echo "<td><img src='../paciente/" . htmlspecialchars($animal['foto_paciente']) . "' alt='Foto do Animal' width='50'></td>";
         echo "<td>" . $animal['nome_paciente'] . "</td>";
         echo "<td>" . $animal['especie'] . "</td>";
         echo "<td>" . $animal['porte'] . "</td>";

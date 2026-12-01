@@ -23,7 +23,8 @@ h1, h2, h5 {
     border-radius: 6px;
 }
 
-.formulario input:not([type="submit"]):not([type="checkbox"]),
+.formulario input[type="text"],
+.formulario input[type="email"],
 .formulario select {
     width: 100%;
     padding: 8px;
@@ -42,4 +43,10 @@ h1, h2, h5 {
     border-radius: 4px;
     text-decoration: none;
     cursor: pointer;
+}
+
+#foto_perfil {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
 }
